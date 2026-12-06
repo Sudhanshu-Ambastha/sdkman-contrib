@@ -1,0 +1,7 @@
+applied_at: 2026-12-06T10:16:24Z
+commit: 7b43221
+run: https://github.com/sdkman/sdkman-contrib/actions/runs/47637456448
+register:
+  name: Jar-Cart
+  description: Jar-Cart is a cross-platform CLI tool written in Go that fetches, caches and runs Java artifacts. It uses a content-addressable cache with hard links, isolated JDK runtimes and multi-module workspaces.
+  website: https://github.com/Sudhanshu-Ambastha/jar-cart
