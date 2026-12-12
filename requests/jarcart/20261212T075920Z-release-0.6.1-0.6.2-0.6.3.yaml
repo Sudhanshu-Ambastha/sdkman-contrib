@@ -1,5 +1,5 @@
 candidate: jarcart
-default: 0.6.2
+default: 0.6.3
 versions:
   - version: 0.6.1
     platforms:
@@ -35,3 +35,20 @@ versions:
       WINDOWS_X64:
         url: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.2/jarcart-0.6.2-windows-x64.zip
         sha256: f01a112a37e140f60b808540a73eb5dfab0102039fc65e7f4fa1897cc2fd340e
+  - version: 0.6.3
+    platforms:
+      LINUX_X64:
+        url: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.3/jarcart-0.6.3-linux-x64.tar.gz
+        sha256: ad7a8489abcdbf84091f94a3248f5f121ba6391113f689f0ad34db892526fd4b
+      LINUX_ARM64:
+        url: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.3/jarcart-0.6.3-linux-arm64.tar.gz
+        sha256: 515337b20d22d0a56a3520b8dc6806767c119cbec42483996fffe51d4977e211
+      MAC_X64:
+        url: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.3/jarcart-0.6.3-macos-x64.tar.gz
+        sha256: 276a1829cc6053dbededfa1e53aaa9e4096b0dfe9dfaf758e2f0fd7567aabc37
+      MAC_ARM64:
+        url: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.3/jarcart-0.6.3-macos-arm64.tar.gz
+        sha256: d58ab6e347b9ad5db35e6f20e24654d63fed57d750004f3fd6810812a118cdc9
+      WINDOWS_X64:
+        url: https://github.com/Sudhanshu-Ambastha/jar-cart/releases/download/v0.6.3/jarcart-0.6.3-windows-x64.zip
+        sha256: ebb5fe5c6cf5c9d75e21625d7f8e16aa6158eab5fa440a0572c18b66fbbc4e38
